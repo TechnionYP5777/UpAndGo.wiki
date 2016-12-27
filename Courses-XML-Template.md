@@ -41,6 +41,10 @@ It contains all courses information provided from UG website.
                 </tutorial>
             </tutorials>
         </lecture>
+        <notes>
+            <note>מיאו מיאו</note>
+            <note>בלה בלה בלה</note>
+            <note>קב-81 עבור הבינלאומי בלבד</note>
     </course>
 </courses>
 ```
