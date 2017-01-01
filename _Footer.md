@@ -3,7 +3,7 @@ This template contains 4 courses build with the new structure
 ```xml
 <courses>
     <course id="123456" name="מבוא לחתולים" points="3">
-        <teacherInCharge name="הלו קיטי" title="פרופ"/>
+        <teacherInCharge name="הלו עזרא קיטי" title="פרופ"/>
         <exams>
             <moedA day="29" month="06" year="2016" time="09:00"/>
             <moedB day="12" month="09" year="2016" time="09:00"/>
@@ -79,7 +79,7 @@ This template contains 4 courses build with the new structure
             <note>אף אחד לא קורא כאן</note>
  		</notes>
     </course>
-	<course id="678910" name="אלרגיות למתקדמים ת'" points="4.5">
+	<course id="678910" name="'אלרגיות למתקדמים ת" points="4.5">
         <teacherInCharge name="אן שובי" title="דר"/>
         <exams>
             <moedA day="11" month="12" year="2016" time="13:00"/>
@@ -132,7 +132,7 @@ This template contains 4 courses build with the new structure
         <notes>
             <note>אל תקרא פה! תמשיך לעבוד</note>
             <note>קארמה רעה</note>
-	</notes>
+		</notes>
     </course>
 </courses>
 ```
