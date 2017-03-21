@@ -7,7 +7,7 @@ Project status overview and brainstorming on future tasks.
 Here we will write what each on of you did. Empty this time
 
 ## AIs for next week: (AI == action items)
-* Prepare the wiqi  page. When doing so, keep in mind that its written for a potential client: it should first convince him to use your project and then provide a user manual. Look at what other teams did. (https://github.com/TechnionYP5777/SmartCity-Market/wiki)
+* **Omri** :Prepare the wiqi  page. When doing so, keep in mind that its written for a potential client: it should first convince him to use your project and then provide a user manual. Look at what other teams did. (https://github.com/TechnionYP5777/SmartCity-Market/wiki)
 * Maven should be fully functional
 * Break down all of the above ideas to smaller tasks. Divide all to 3 priorities: 
    critical, must, nice to have.
