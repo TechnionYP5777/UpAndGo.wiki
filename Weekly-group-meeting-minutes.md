@@ -15,5 +15,5 @@ Here we will write what each on of you did. Empty this time
 * **koby** :Continuous Integration (CI)  should be up and running. Look here for reference: https://github.com/TechnionYP5777/SmartCity-Market/wiki/Continues-Integration-with-Travis:-Intro-&-Configuration - **DONE**
 * **koby** :Code coverage should be up and running. Look here for reference: https://github.com/TechnionYP5777/SmartCity-Market/wiki/Integrating-Codecov-with-a-GitHub-project-%28Coverage-tool%29 - **DONE**
 * **Nikita**: Go over the current code and document properly according to course guidelines.
-* Generate a list of current labels, with explanation on each one (do this in a wiqi page)
+* **Yaniv**: Generate a list of current labels, with explanation on each one (do this in a wiqi page)
 * **Tanya**: get "ok" from Yossi regarding switching to web
