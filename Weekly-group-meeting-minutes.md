@@ -12,7 +12,7 @@ Here we will write what each on of you did. Empty this time
 * **Dan**: Break down all of the above ideas to smaller tasks. Divide all to 3 priorities: 
    critical, must, nice to have.
 * **Dan**: Try to give time estimations to each task (in hours). For big/new tasks you may want to break it down to "study, implementation, testing"
-* Continuous Integration (CI)  should be up and running. Look here for reference: https://github.com/TechnionYP5777/SmartCity-Market/wiki/Continues-Integration-with-Travis:-Intro-&-Configuration
+* **koby** :Continuous Integration (CI)  should be up and running. Look here for reference: https://github.com/TechnionYP5777/SmartCity-Market/wiki/Continues-Integration-with-Travis:-Intro-&-Configuration
 * **koby** :Code coverage should be up and running. Look here for reference: https://github.com/TechnionYP5777/SmartCity-Market/wiki/Integrating-Codecov-with-a-GitHub-project-%28Coverage-tool%29 
 * Go over the current code and document properly according to course guidelines.
 * Generate a list of current labels, with explanation on each one (do this in a wiqi page)
