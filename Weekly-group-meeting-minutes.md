@@ -8,12 +8,12 @@ Here we will write what each on of you did. Empty this time
 
 ## AIs for next week: (AI == action items)
 * **Omri** :Prepare the wiqi  page. When doing so, keep in mind that its written for a potential client: it should first convince him to use your project and then provide a user manual. Look at what other teams did. (https://github.com/TechnionYP5777/SmartCity-Market/wiki)
-* Maven should be fully functional
+* **Nikita**: Maven should be fully functional
 * **Dan**: Break down all of the above ideas to smaller tasks. Divide all to 3 priorities: 
    critical, must, nice to have.
 * **Dan**: Try to give time estimations to each task (in hours). For big/new tasks you may want to break it down to "study, implementation, testing"
 * **koby** :Continuous Integration (CI)  should be up and running. Look here for reference: https://github.com/TechnionYP5777/SmartCity-Market/wiki/Continues-Integration-with-Travis:-Intro-&-Configuration - **DONE**
 * **koby** :Code coverage should be up and running. Look here for reference: https://github.com/TechnionYP5777/SmartCity-Market/wiki/Integrating-Codecov-with-a-GitHub-project-%28Coverage-tool%29 - **DONE**
-* Go over the current code and document properly according to course guidelines.
+* **Nikita**: Go over the current code and document properly according to course guidelines.
 * Generate a list of current labels, with explanation on each one (do this in a wiqi page)
 * **Tanya**: get "ok" from Yossi regarding switching to web
