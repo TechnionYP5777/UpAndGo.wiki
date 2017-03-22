@@ -5,7 +5,7 @@ Up & Go project is a course scheduling program designed specifically to answer t
 The project, given list of courses, automatically generates a set of schedules of which the student is free to pick, that take to consideration conditions that the user is able to choose from (i.e free days, minimum free time between classes etc..) in order to maximize the user's satisfaction and to answer his demands as much as possible. 
   
 ## The Need
-The need for the project came up after previous scheduling programs such as [UDonkey](http://nssl.eew.technion.ac.il/files/Projects/UDonkey/html/Description.htm) and [TTime](http://lutzky.net/ttime/) stop their maintenance and in the last semesters were completely disabled for use. meanwhile, another program, [choice freak](http://choicefreak.appspot.com/tech/), which is very simple non-automatic scheduling program start charging money for students' use.<br>
+The need for the project came up after previous scheduling programs such as [UDonkey](http://nssl.eew.technion.ac.il/files/Projects/UDonkey/html/Description.htm) and [TTime](http://lutzky.net/ttime/) stoped their maintenance and in the last semesters were completely disabled for use. meanwhile, another program, [choice freak](http://choicefreak.appspot.com/tech/), which is very simple non-automatic scheduling program started to charge money for students' use.<br>
 Up & Go is intended to be free of charge program that will provide more tools in the student's hand in his weekly schedule planning.      
  
 ## Future Features
