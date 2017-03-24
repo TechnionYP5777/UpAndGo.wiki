@@ -3,9 +3,9 @@
 - display exams' time. and sort by it.(what do you mean by sorting by it?)
 - manual course scheduling.
 - update database daily by parsing UG.
-- add social network's features: shared schedule - between friends, between people from the same course, etc... building  schedule that friends will have lessons at the same time at shared courses.
+- add social network's features: shared schedule - between friends, between people from the same course, etc... building  schedule that friends will have lessons at the same time at shared courses. - **must (or at least some of the features suggested).**
 - add hardcoded constraints for times that I can't have lectures.
 - notifications through email or telephone about changes in the chosen course.
 - write schedule right to Google docs calendar.
 - integrate with Chrome plugin for UG.
-- print to PDF (nice to have).
+- print to PDF - **nice to have**.
