@@ -1,6 +1,6 @@
 - transfer to Web interface (gwt).
 - user identification via gmail, facebook, guest-mode or local registration for our system.
-- display exams' time. and sort by it.
+- display exams' time. and sort by it.(what do you mean by sorting by it?)
 - manual course scheduling.
 - update database daily by parsing UG.
 - add social network's features: shared schedule - between friends, between people from the same course, etc... building  schedule that friends will have lessons at the same time at shared courses.
