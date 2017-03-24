@@ -1,5 +1,5 @@
 - transfer to Web interface (gwt) - **critical**
-- user identification via gmail, facebook, guest-mode or local registration for our system - **must (at least one method for authentication, preferably more than one).
+- user identification via gmail, facebook, guest-mode or local registration for our system - **must (at least one method for authentication, preferably more than one)**
 - display exams' time. and sort by it.(what do you mean by sorting by it?) - **must**
 - manual course scheduling - **must**
 - update database daily by parsing UG - **must**
