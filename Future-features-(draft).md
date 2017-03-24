@@ -1,6 +1,6 @@
 - transfer to Web interface (gwt) - **critical**
 - user identification via gmail, facebook, guest-mode or local registration for our system - **must (at least one method for authentication, preferably more than one)**
-- display exams' time. and sort by it.(what do you mean by sorting by it?) - **must**
+- display exams' time. and sort by it (what do you mean by sorting by it?) - **must**
 - manual course scheduling - **must**
 - update database daily by parsing UG - **must**
 - add social network's features: shared schedule - between friends, between people from the same course, etc... building  schedule that friends will have lessons at the same time at shared courses - **must (or at least some of the features suggested)**
