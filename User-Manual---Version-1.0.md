@@ -54,4 +54,4 @@ These features allow you to set the start and finish times of your classes. All 
 **_IMPORTENT - THE PROGRAM DOESN'T GUARANTEES FULL COMPLIANCE TO THE GIVEN CONSTRAINTS, IT WORKS BY BEST-EFFORT METHOD SO IF IT IS NOT POSSIBLE TO GENERATE SCHEDULE THAT IMPLEMENTS ALL OF THE LIMITATION IT WILL DISPLAY THE NEXT POSSIBLE SCHEDULE THAT CONTAINS MAXIMUM AMMOUNT OF CONSTRAINTS_**
 
 ## Technical support
-If you encounter a problem during your work with the system, please contact us in the 'Issues' section on this repository. 
+If you encounter any problem during your work with the system, please contact us in the 'Issues' section on this repository. 
