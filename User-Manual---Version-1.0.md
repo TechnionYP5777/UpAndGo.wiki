@@ -15,7 +15,7 @@ In order to choose a course you can double click the course -or- select it and p
 ![](https://raw.githubusercontent.com/TechnionYP5777/UpAndGo/master/images/insertCourse.png)<br>
 ### Searching and Finding a Course
 There are several ways to find a course:
-1. You can filter the courses' list by faculty by pressing the bar under the list and pick the desired faculty, the list will now present only courses from this faculty.<br>
+1. You can filter the courses' list by faculty by pressing the bar under the list and pick the desired faculty. The list will now present only courses from this faculty.<br>
 ![](https://raw.githubusercontent.com/TechnionYP5777/UpAndGo/master/images/faculty2.png)
 ![](https://raw.githubusercontent.com/TechnionYP5777/UpAndGo/master/images/faculty1.png)<br>
 2. You can use the search bar above the list by typing either the course number -or- the course name and pressing enter.
@@ -53,5 +53,12 @@ These features allow you to set the start and finish times of your classes. All 
 
 **_IMPORTANT - THE PROGRAM DOESN'T GUARANTEE FULL COMPLIANCE WITH THE GIVEN CONSTRAINTS, IT WORKS BY BEST-EFFORT METHOD SO IF IT IS NOT POSSIBLE TO GENERATE SCHEDULE THAT IMPLEMENTS ALL OF THE LIMITATIONS, IT WILL DISPLAY THE NEXT POSSIBLE SCHEDULE THAT CONTAINS MAXIMUM AMOUNT OF CONSTRAINTS_**
 
+### Saving schedule
+After building the schedule, you can save it so you can come back to it every time you'll open the program.<br>
+To do so, all you need to do is to press the 'save schedule' button near the build button.<br>
+![](https://raw.githubusercontent.com/TechnionYP5777/UpAndGo/master/images/saveschedule.png)<br>
+* Another option is a pop-up window that will appear when you'll exit the program, and it will ask you if you want to save the current schedule. Press 'Yes' to confirm the save.<br>
+![](https://raw.githubusercontent.com/TechnionYP5777/UpAndGo/master/images/exitwindow.png)<br>
+ 
 ## Technical support
 If you encounter any problem during your work with the system, please contact us in the 'Issues' section on this repository. 
