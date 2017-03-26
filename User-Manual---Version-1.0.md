@@ -51,7 +51,7 @@ By ticking the box the program will try to minimize the ammount of dead time bet
 These features allow you to set the start and finish times of your classes. All you got to do is to tick the relevant box and set the desired time to start your day or the time to finish it.<br>
 ![](https://raw.githubusercontent.com/TechnionYP5777/UpAndGo/master/images/startfinish.png)<br>
 
-**_IMPORTANT - THE PROGRAM DOESN'T GUARANTEES FULL COMPLIANCE WITH THE GIVEN CONSTRAINTS, IT WORKS BY BEST-EFFORT METHOD SO IF IT IS NOT POSSIBLE TO GENERATE SCHEDULE THAT IMPLEMENTS ALL OF THE LIMITATIONS, IT WILL DISPLAY THE NEXT POSSIBLE SCHEDULE THAT CONTAINS MAXIMUM AMOUNT OF CONSTRAINTS_**
+**_IMPORTANT - THE PROGRAM DOESN'T GUARANTEE FULL COMPLIANCE WITH THE GIVEN CONSTRAINTS, IT WORKS BY BEST-EFFORT METHOD SO IF IT IS NOT POSSIBLE TO GENERATE SCHEDULE THAT IMPLEMENTS ALL OF THE LIMITATIONS, IT WILL DISPLAY THE NEXT POSSIBLE SCHEDULE THAT CONTAINS MAXIMUM AMOUNT OF CONSTRAINTS_**
 
 ## Technical support
 If you encounter any problem during your work with the system, please contact us in the 'Issues' section on this repository. 
