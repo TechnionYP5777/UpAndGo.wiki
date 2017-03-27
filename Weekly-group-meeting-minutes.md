@@ -17,3 +17,38 @@ Here we will write what each on of you did. Empty this time
 * **Nikita**: Go over the current code and document properly according to course guidelines. - **DONE**
 * **Yaniv**: Generate a list of current labels, with explanation on each one (do this in a wiqi page) - **DONE**
 * **Tanya**: get "ok" from Yossi regarding switching to web
+  
+  
+  
+  
+  
+# **weekly meeting: monday @13:30 place: TBD (==to be determined)**
+
+# 27/03/17 - Nikita
+Continuation of project status overview and brainstorming on future tasks.
+
+## Status:
+Here we will write what each on of you did. Empty this time
+
+## AIs for next week: (AI == action items)
+* **Koby** : Code coverage - check if tests cover GUI.
+* **Koby** : Write presentation of the project plan for the semester (take a look at Misc. section below).
+* **Yaniv** : Write mail to UG's administration and as read-only permissions to get information about courses from server (their DB).
+* **Omri** : Write coding standards to Wiki (take a look at Misc. section below).
+* **Dan** : Install logging library.
+* **Yaniv** : remove label "implementation" and "study" and "feature". add label "server".
+
+## Misc.:
+* Take a look at the page "Important dates" for dates of the forthcoming events.
+* About Ionic: we most likely won't use it, as there is an alternative within gwt.
+* About new issues: every issue should have one of the following labels: blocking, critical, must, nice to have. And at least one of the following: model, controller, view (GUI), testing, general (instead of infrastructure, not code related).
+* About project plan presentation:  
+About 8 slides. 1st slide - project background and general description. Remaining slides are about what we are going to do during the semester (i.e. new features).  
+We have to be prepared for Yosi's questions about testing, error handling, logging, etc... We have to make up some exceptions or errors to simulate the writing to the system log (i.e. zero division, save empty schedule, etc...).  
+We have to show milestones and what we are going to do between them.
+* About logging (raw translation of Yosi's quote): "There are some approaches: the standard one is to find existing logging library and use it. There are some of them that are standard and convenient. You can as well implement something smaller of our own. There is my (Yosi's) implementation that you can steal: classes "monitor" and "fault" in Spartanization project".
+* About coding standards:  
+A. Code coverage: Define which new technology they use, list of packages to be covered and expected level.  
+B. Testing: How to write tests, run them, etc. What's the expected code coverage and for which packages? Some packages may be excempt. Also describe a simple test procedure, e.g., mvn test.   
+C. Install Me: Include which "mvn build"s should be done, instalation procedure, operation, web instructions, eclipse instructions, whatever is necessary.   
+
