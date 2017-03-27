@@ -5,7 +5,7 @@ Being a student in the Technion is hard enough and current scheduling program av
 Up & Go is a free, easy to use, automatic scheduler designed by a team of Technion's students in order make the weekly planning a bit more easier.<br>
 ![](https://raw.githubusercontent.com/TechnionYP5777/UpAndGo/master/images/main.png)
 ## Installation 
-----TBD----
+[See installation instructions page](https://github.com/TechnionYP5777/UpAndGo/wiki/Installation-instructions)
 
 ## Course selection
 ### Picking a course
