@@ -34,10 +34,10 @@ Continuation of project status overview and brainstorming on future tasks.
 ## AIs for next week: (AI == action items)
 * **Koby** : Code coverage - check if tests cover GUI.  - **DONE** (thanks to Yarden)
 * **Koby** : Write presentation of the project plan for the semester (take a look at Misc. section below). - won't do all of it this week since we need to decide about error management and etc. I think it should be done incrementally each week until the presentation time.
-* **Yaniv** : Write mail to UG's administration and as read-only permissions to get information about courses from server (their DB).
+* **Yaniv** : Write mail to UG's administration and as read-only permissions to get information about courses from server (their DB). - **DONE**
 * **Omri** : Add the requested pages to Wiki (take a look at Misc. section below) and study Google API for authentication.
 * **Dan** : Install logging library.
-* **Yaniv** : remove label "implementation" and "study" and "feature". add label "server".
+* **Yaniv** : remove label "implementation" and "study" and "feature". add label "server". - **DONE**
 * **Everyone** : learn about gwt.
 
 ## Misc.:
