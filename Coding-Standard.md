@@ -1,4 +1,4 @@
----Work in progress---
+---Work in progress---<br>
 This page will detail the coding standards of Up&Go project. Each member should restrict to them.
 
 # Develop Languages, Environments & IDE
