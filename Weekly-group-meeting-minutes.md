@@ -37,6 +37,7 @@ Here we will write what each on of you did. Empty this time
 * **Omri** : Write coding standards to Wiki (take a look at Misc. section below).
 * **Dan** : Install logging library.
 * **Yaniv** : remove label "implementation" and "study" and "feature". add label "server".
+* **Everyone** : learn about gwt.
 
 ## Misc.:
 * Take a look at the page "Important dates" for dates of the forthcoming events.
