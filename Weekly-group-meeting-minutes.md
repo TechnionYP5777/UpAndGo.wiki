@@ -25,11 +25,11 @@ Here we will write what each on of you did. Empty this time
 Continuation of project status overview and brainstorming on future tasks.
 
 ## Status:
-Nikita - Documented all of existing code as required by course guidelines. Tried to set up maven. Encountered some issues with DB. Currently its not possible to run from maven, need to run from eclipce. Once the project moves to web, the issue will be resolved
-Dan - break down of tasks including prioritize and time estimations
-Kobi - made Travis work. Runs after each commit. Same for Code coverage. ~3 min after a commit an indication will appear next to it (pass/fail). Code coverage doesn't "ignore" specified code sections. Will continue looking into this for next week.
-Omri - prepered the wiki page + user guide. Instalation instructions are still missing. Will be done till next time
-Yaniv - started working on extracting the data from UG instead from a rep file. Will contact UG to ask for R-access to their DB
+* Nikita - Documented all of existing code as required by course guidelines. Tried to set up maven. Encountered some issues with DB. Currently its not possible to run from maven, need to run from eclipce. Once the project moves to web, the issue will be resolved
+* Dan - break down of tasks including prioritize and time estimations
+* Kobi - made Travis work. Runs after each commit. Same for Code coverage. ~3 min after a commit an indication will appear next to it (pass/fail). Code coverage doesn't "ignore" specified code sections. Will continue looking into this for next week.
+* Omri - prepared the wiki page + user guide. Installation instructions are still missing. Will be done till next time
+* Yaniv - started working on extracting the data from UG instead from a rep file. Will contact UG to ask for R-access to their DB
 
 ## AIs for next week: (AI == action items)
 * **Koby** : Code coverage - check if tests cover GUI.
