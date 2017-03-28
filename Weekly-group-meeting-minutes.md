@@ -35,7 +35,7 @@ Continuation of project status overview and brainstorming on future tasks.
 * **Koby** : Code coverage - check if tests cover GUI.
 * **Koby** : Write presentation of the project plan for the semester (take a look at Misc. section below).
 * **Yaniv** : Write mail to UG's administration and as read-only permissions to get information about courses from server (their DB).
-* **Omri** : Add the requested pages to Wiki (take a look at Misc. section below).
+* **Omri** : Add the requested pages to Wiki (take a look at Misc. section below) and study Google API for authentication.
 * **Dan** : Install logging library.
 * **Yaniv** : remove label "implementation" and "study" and "feature". add label "server".
 * **Everyone** : learn about gwt.
