@@ -38,7 +38,7 @@ Continuation of project status overview and brainstorming on future tasks.
 * **Omri** : Add the requested pages to Wiki (take a look at Misc. section below) and study Google API for authentication.
 * **Dan** : Install logging library.
 * **Yaniv** : remove label "implementation" and "study" and "feature". add label "server". - **DONE**
-* **Everyone** : learn about gwt.
+* **Nikita** : learn about gwt and summarize it in Wiki.
 * Update the list of labels you're going to use this semester as agreed on
 
 ## Misc.:
