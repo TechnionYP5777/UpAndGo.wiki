@@ -39,6 +39,7 @@ Continuation of project status overview and brainstorming on future tasks.
 * **Dan** : Install logging library.
 * **Yaniv** : remove label "implementation" and "study" and "feature". add label "server". - **DONE**
 * **Everyone** : learn about gwt.
+* Update the list of labels you're going to use this semester as agreed on
 
 ## Misc.:
 * Take a look at the page "Important dates" for dates of the forthcoming events.
