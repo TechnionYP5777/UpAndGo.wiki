@@ -1,3 +1,12 @@
+* Documentation
+    * [Coding Standard](Coding-Standard)
+    * [Installation instructions](Installation-instructions)
+    * [User manual](User-Manual---Version-1.0)
+* For developers
+    * [List of labels](List-of-labels)
+    * [Important dates](Important-dates)
+    * [Logging](Logging)
+    * [Testing](Testing)
 * Stand-up Meetings
     * [week 1](weekly-22.03.17)
     * [week 2](weekly-27-03-17) 
