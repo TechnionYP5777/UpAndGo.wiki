@@ -17,3 +17,17 @@ Each class should include a documentation that contains the name of the Author a
  * 
  */
 ```
+
+# Switching between program version
+After releasing version 1.0 we've split the code in order to transer the project into a web-based platform.<br>
+Version 1.0 is available by using the following git command:<br>
+```
+git checkout old_project
+```
+And in order to return to the latest code run the git command:<br>
+```
+git checkout master
+```
+
+# Misc.
+* When working on the code, commit your code as much as can.
