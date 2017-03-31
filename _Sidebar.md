@@ -8,6 +8,7 @@
     * [Logging](Logging)
     * [Testing](Testing)
     * [Some GWT insights](Some-GWT-insights)
+    * [GWT - first steps](GWT---first-steps)
 * Stand-up Meetings
     * [week 1](weekly-22.03.17)
     * [week 2](weekly-27-03-17) 
