@@ -42,29 +42,21 @@ Note, that by default some static port is used for server and client. If you wan
   
   
   
+## 4. Styles and themes.  
+  
+To set application theme as one of the existing themes, add to the xml manifest new entry `<inherits name=”com.google.user.theme.THEME_NAME”/>`. There are three basic themes: “_standard.Standard_”, “_chrome.Chrome_” and “_dark.Dark_”. 
   
   
 ## 5. Some useful classes and methods.
 
 1) **EntryPoint** – interface to allow a class to act as a module entry point.  
-  
 2) **RootPanel** – the panel to which all other widgets must ultimately be added. RootPanels are never created directly. Rather, they are accessed via RootPanel.get().  
 You can also use get() to access any block or widget inside your html body. E.g. if we define <div id=”myDiv”/> inside it, then we can access it by calling RootPanel.get(“myDiv”);  
-  
 3) **panel.add(Widget w)** – add new widget to panel (here: panel = RootPanel.get(...)).  
-
 4) **new Label(String text)** – creates a (widget) label with specified text.  
-  
 5) **new Button(String text)** – creates a (widget) button with specified text.  
-  
 6) Here is a Widget gallery for all types of  widgets that are supported by GWT: [WidgetGallery](http://www.gwtproject.org/doc/latest/RefWidgetGallery.html).  
+7) **Window.alert(String msg)** – creates alert window in front of user.
+ 
   
-7) **Window.alert(String msg)** – creates alert window in front of user.  
-  
-  
-  
-
-
-
-
 
