@@ -3,7 +3,7 @@
 ![](https://github.com/TechnionYP5777/UpAndGo/blob/master/images/mvp.png?raw=true)  
   
 1) The **model** is an interface defining the data to be displayed or otherwise acted upon in the user interface. The model encompasses business objects.  
-2) The **presenter** acts upon the model and the view. It retrieves data from repositories (the model), and formats it for display in the view. The presenter contains all of the logic for application.  
+2) The **presenter** acts upon the model and the view. It retrieves data from repositories (the model), and formats it for display in the view. The presenter contains most of the business logic for application.  
 3) The **view** is a passive interface that displays data (the model) and routes user commands (events) to the presenter to act upon that data. The view contains all of the UI components that make up our application. Normally, the view implementation instantiates the concrete presenter object, providing a reference to itself.  
   
 Main advantages of the MVP pattern:  
