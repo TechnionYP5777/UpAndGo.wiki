@@ -92,7 +92,9 @@ If you want to log events in your class, simply import logger.Log into your clas
 
 ` import logger.Log;`
 
-and then use Log as if it were an instance of [Logger](https://www.slf4j.org/api/org/slf4j/Logger.html). For example:
+Now, when you want to log a message at the level XXX, you simply write:
+`Log.XXX(message)`
+For example:
 ```
 Log.debug("debug_msg");
 Log.error("error_msg");
