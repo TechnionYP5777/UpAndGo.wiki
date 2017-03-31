@@ -20,5 +20,5 @@ It’s important to keep in mind that not all events should be placed on the Eve
 App-wide events are really the only events that you want to be passing around on the Event Bus.  
 3) **History and view transitions** – One of the more integral parts of any web app is the handling of history events. History events are token strings that represent some new state within your application. Think of them as “markers” for where you are in the application.  
   
-In the image below you can see an example (was taken from [here](http://www.gwtproject.org/articles/mvp-architecture.html)) of how all those parts are integrated in the simple Contact List App:  
+In the image below you can see an example (was taken from [here](http://www.gwtproject.org/articles/mvp-architecture.html)) of how all those parts are integrated in the sample Contact List App:  
 ![](http://www.gwtproject.org/images/mvp_diagram.png)
