@@ -11,6 +11,7 @@
     * [GWT - UiBinder](GWT---UiBinder)
     * [GWT - Tips & Insights](GWT---Tips-&-Insights)
     * [MVP Desing Pattern](MVP-Desing-Pattern)
+    * [GWT & MVP](GWT-&-MVP)
 * Stand-up Meetings
     * [week 1](weekly-22.03.17)
     * [week 2](weekly-27-03-17) 
