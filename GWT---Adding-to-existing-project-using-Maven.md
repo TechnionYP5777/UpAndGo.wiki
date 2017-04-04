@@ -162,4 +162,4 @@ http://java.sun.com/xml/ns/javaee/web-app_2_5.xsd" version="2.5">
   </body>
 </html>
 ```
-6. Write click on your project and select: **Maven -> Update Project** then click **OK**
+6. Right click on your project and select: **Maven -> Update Project** then click **OK**
