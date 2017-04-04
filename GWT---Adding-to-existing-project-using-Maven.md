@@ -1,5 +1,5 @@
 1. If GWT isn't already installed, follow [this guide](http://gwt-plugins.github.io/documentation/gwt-eclipse-plugin/Download.html)
-2. Create a new package under 'src/main/java' named 'presenter'. Inside it, create a new XML file named 'Webapp.gwt.xml' and edit it to include:
+2. Create a new package named ```presenter``` under ```src/main/java```. Inside it, create a new XML file named ```Webapp.gwt.xml``` and edit it to include:
 
 ```
 <?xml version="1.0" encoding="UTF-8"?>
@@ -34,7 +34,7 @@
 </module>
 ```
 
-3. Edit the pom.xml file to include:
+3. Edit the ```pom.xml``` file to include:
 ```
   <properties>
     <!-- Setting maven.compiler.source to something different to 1.8
@@ -135,7 +135,7 @@
 
   <packaging>war</packaging>
 ```
-4. Create a folder named 'webapp' under 'src/main'. Create a folder named 'WEB-INF' under 'src/main/webapp'. Create a file named web.xml inside 'src/main/webapp/WEB-INF' that includes:
+4. Create a folder named ```webapp``` under ```src/main```. Create a folder named ```WEB-INF``` under ```src/main/webapp```. Create a file named ```web.xml``` inside ```src/main/webapp/WEB-INF``` that includes:
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
