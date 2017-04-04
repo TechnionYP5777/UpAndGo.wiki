@@ -12,4 +12,8 @@ Project status overview and brainstorming on future tasks.
 ## Meeting points
 * Integrating logging commands in project (not high priority for now).<br>
 * Increasing code coverage (currently stands on 57%).<br>
-* Simplified and breaking the transsmion 
+* Simplified and breaking the task of transfering the code into web-based platform to smaller tasks.<br>
+* Creating project presentation.<br>
+* **A meeting is scheduled for 18.4 At 10:00 for presentation's dry-run.**<br>
+
+## AIs for next week
