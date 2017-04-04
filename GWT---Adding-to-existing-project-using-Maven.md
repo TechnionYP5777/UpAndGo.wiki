@@ -135,4 +135,14 @@
 
   <packaging>war</packaging>
 ```
-4. Create a folder named 'webapp' under 'src/main'. Create a folder named 'WEB-INF' under
+4. Create a folder named 'webapp' under 'src/main'. Create a folder named 'WEB-INF' under 'src/main/webapp'. Create a file named web.xml inside 'src/main/webapp/WEB-INF' that includes:
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xmlns="http://java.sun.com/xml/ns/javaee"
+xmlns:web="http://java.sun.com/xml/ns/javaee/web-app_2_5.xsd"
+xsi:schemaLocation="http://java.sun.com/xml/ns/javaee
+http://java.sun.com/xml/ns/javaee/web-app_2_5.xsd" version="2.5">
+  
+</web-app>
+```
