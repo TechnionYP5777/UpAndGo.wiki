@@ -1,3 +1,5 @@
+# A guide on how to add GWT to an existing Maven project
+
 1. If GWT isn't already installed, follow [this guide](http://gwt-plugins.github.io/documentation/gwt-eclipse-plugin/Download.html)
 
 2. Create a new package named `presenter` under `src/main/java`. Inside it, create a new XML file named `Webapp.gwt.xml` and edit it to include:
