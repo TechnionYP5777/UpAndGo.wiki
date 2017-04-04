@@ -80,11 +80,10 @@
     </dependency>
   </dependencies>
   
-  <build>
-		<sourceDirectory>src/main/java</sourceDirectory>
+<build>
+  <sourceDirectory>src/main/java</sourceDirectory>
 
   <plugins>
-
     <!-- GWT Maven Plugin-->
     <plugin>
         <groupId>net.ltgt.gwt.maven</groupId>
@@ -132,7 +131,7 @@
         </configuration>
       </plugin>
 </plugins>
-
+</build>
 
   <packaging>war</packaging>
 ```
