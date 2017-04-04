@@ -1,4 +1,4 @@
-# A guide on how to add GWT to an existing Maven project
+## A guide on how to add GWT to an existing Maven project
 
 1. If GWT isn't already installed, follow [this guide](http://gwt-plugins.github.io/documentation/gwt-eclipse-plugin/Download.html)
 
