@@ -28,7 +28,6 @@
   </dependencyManagement>
 
   <dependencies>
-
     <dependency>
       <groupId>com.google.gwt</groupId>
       <artifactId>gwt-servlet</artifactId>
@@ -47,8 +46,6 @@
   </dependencies>
   
 <build>
-  <sourceDirectory>src/main/java</sourceDirectory>
-
   <plugins>
     <!-- GWT Maven Plugin-->
     <plugin>
@@ -99,10 +96,11 @@
 </plugins>
 </build>
 
-  <packaging>war</packaging>
+<packaging>war</packaging>
 ```
+3. Right click on your project and select: **Maven -> Update Project** then click **OK**
 
-3. Create a new package named `presenter` under `src/main/java`. Inside it, create a new XML file named `Webapp.gwt.xml` and edit it to include:
+4. Create a new package named `presenter` under `src/main/java`. Inside it, create a new XML file named `Webapp.gwt.xml` and edit it to include:
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
@@ -136,7 +134,7 @@
 </module>
 ```
 
-4. Create a folder named ```webapp``` under ```src/main```. Create a folder named ```WEB-INF``` under ```src/main/webapp```. Create a file named ```web.xml``` inside ```src/main/webapp/WEB-INF``` that includes:
+5. Create a folder named ```webapp``` under ```src/main```. Create a folder named ```WEB-INF``` under ```src/main/webapp```. Create a file named ```web.xml``` inside ```src/main/webapp/WEB-INF``` that includes:
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
@@ -147,7 +145,7 @@ http://java.sun.com/xml/ns/javaee/web-app_2_5.xsd" version="2.5">
   
 </web-app>
 ```
-5. Create a file named webapp.html under 'src/main/webapp' that includes:
+6. Create a file named webapp.html under 'src/main/webapp' that includes:
 ```
 <!doctype html>
 <html>
@@ -163,6 +161,5 @@ http://java.sun.com/xml/ns/javaee/web-app_2_5.xsd" version="2.5">
   </body>
 </html>
 ```
-6. Right click on your project and select: **Maven -> Update Project** then click **OK**
 7. Right click on your project and select: **New -> Entry Point Class**. The Module should be ```presenter.Webapp``` and the package should be ```presenter.client```. Name the class ```Webapp``` and press **Finish**. The new class has a method named `onModuleLoad()`. Add the line `RootPanel.get().add(new Label("Hello World"));` to this method.
 8. Right click on your project and select: **Run as -> GWT Development mode** then double click on the URL to test whether it compiled correctly
