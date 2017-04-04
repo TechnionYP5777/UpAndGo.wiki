@@ -117,7 +117,7 @@
           <classpathScope>compile+runtime</classpathScope>
           <!-- URL(s) that should be opened by DevMode (gwt:devmode). -->
           <startupUrls>
-            <startupUrl>Testmaven.html</startupUrl>
+            <startupUrl>Webapp.html</startupUrl>
           </startupUrls>
         </configuration>
       </plugin>
@@ -135,4 +135,4 @@
 
   <packaging>war</packaging>
 ```
-
+4. Create a folder named 'webapp' under 'src/main'. Create a folder named 'WEB-INF' under
