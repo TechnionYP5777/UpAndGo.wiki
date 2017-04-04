@@ -146,3 +146,20 @@ http://java.sun.com/xml/ns/javaee/web-app_2_5.xsd" version="2.5">
   
 </web-app>
 ```
+5. Create a file named webapp.html under 'src/main/webapp' that includes:
+```
+<!doctype html>
+<html>
+  <head>
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8">
+    <title>index</title>
+    <script type="text/javascript" language="javascript" src="webapp/webapp.nocache.js"></script>
+  </head>
+
+  <body>
+    <iframe src="javascript:''" id="__gwt_historyFrame" tabIndex='-1' style="position:absolute;width:0;height:0;border:0"></iframe>
+
+  </body>
+</html>
+```
+6. Write click on your project and select: **Maven -> Update Project** then click **OK**
