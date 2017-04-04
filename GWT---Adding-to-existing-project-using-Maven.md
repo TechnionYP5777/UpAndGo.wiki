@@ -1,5 +1,6 @@
 1. If GWT isn't already installed, follow [this guide](http://gwt-plugins.github.io/documentation/gwt-eclipse-plugin/Download.html)
-2. Create a new package named ```presenter``` under ```src/main/java```. Inside it, create a new XML file named ```Webapp.gwt.xml``` and edit it to include:```
+2. Create a new package named `presenter` under `src/main/java`. Inside it, create a new XML file named `Webapp.gwt.xml` and edit it to include:
+```
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
   When updating your version of GWT, you should also update this DTD reference,
