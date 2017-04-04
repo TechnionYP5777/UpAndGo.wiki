@@ -161,8 +161,8 @@ http://java.sun.com/xml/ns/javaee/web-app_2_5.xsd" version="2.5">
 
 <packaging>war</packaging>
 ```
-6. Right click on your project and select: **Maven -> Update Project** then click **OK**
+6. Right click on your project and select: **Maven → Update Project** then click **OK**
 
-5. Right click on your project and select: **New -> Entry Point Class**. The Module should be `presenter.Webapp` and the package should be `presenter.client`. Name the class `Webapp` and press **Finish**. The new class has a method named `onModuleLoad()`. Add the line `RootPanel.get().add(new Label("Hello World"));` to this method.
+5. Right click on your project and select: **New → Entry Point Class**. The Module should be `presenter.Webapp` and the package should be `presenter.client`. Name the class `Webapp` and press **Finish**. The new class has a method named `onModuleLoad()`. Add the line `RootPanel.get().add(new Label("Hello World"));` to this method.
 
-8. Right click on your project and select: **Run as -> GWT Development mode** then double click on the URL to test whether it compiled correctly
+8. Right click on your project and select: **Run as → GWT Development mode** then double click on the URL to test whether it compiled correctly
