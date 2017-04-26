@@ -28,5 +28,5 @@
 
 * **Nikita** - split the presenter interface in to two different presenters.
 
-* **Yaniv**: - study MVP pattern, and TBD.
+* **Yaniv**: - study MVP pattern, and start designing the website with CSS.
 
