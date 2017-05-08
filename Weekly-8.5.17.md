@@ -14,10 +14,10 @@
 
 * **Koby** - works on login GUI and implementation
 
-* **Dan** - 
+* **Dan** - finish working on app controller. implement dependencies injection. add course details to views.
 
-* **Omri** - 
+* **Omri** - finish working on scheduler presenter.
 
-* **Nikita** - 
+* **Nikita** - works on fixing bugs on RPC. refactoring course details presenter.
 
-* **Yaniv**: - finish working on styling and start working on UG scraper
+* **Yaniv**: - refactor views. finish working on styling and start working on UG scraper
