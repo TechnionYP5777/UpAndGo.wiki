@@ -21,6 +21,7 @@
     * [week 5](Weekly-1.5.17)
     * [week 6](Weekly-8.5.17)
 * Useful links
+    * [[GwtBootstrap3 demo | http://gwtbootstrap3.github.io/gwtbootstrap3-demo/#home]]
     * [[Boris Van Sosins Code|   https://www.dropbox.com/s/ejuenkxzkg5xi6f/yossi_gil-g6a-b9f3514bdf75.zip?dl=0 ]]
     * [[Boris Van Sosins user manual |   https://www.dropbox.com/s/378e1twha010y2i/user_manual.pdf?dl=0 ]]
     * [[Finish icon of cat | http://www.iconka.com]]
