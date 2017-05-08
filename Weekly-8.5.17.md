@@ -2,7 +2,7 @@
 
 * **Koby** - timetable GUI presents dynamically generated data 
 
-* **Dan** - done working on course selection presenter and logs sending from client to server
+* **Dan** - done working on course selection presenter and logs sending from client to server and started working on AppController
 
 * **Omri** - presenters unification and done working on time table presenter
 
