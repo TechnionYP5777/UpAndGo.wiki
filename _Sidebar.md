@@ -27,4 +27,4 @@
     * [[Finish icon of cat | http://www.iconka.com]]
     * [[UDonkey project |   http://nssl.eew.technion.ac.il/files/Projects/UDonkey/html/index.htm ]]
     * [[TTime |   http://lutzky.net/ttime/ ]]
-    * [[Sly - one-directional scrolling with item-based navigation support | http://codepen.io/ritz078/pen/bEYOov]] 
+    * [[Sly - one-directional scrolling with item-based navigation support | http://darsa.in/sly]] 
