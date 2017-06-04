@@ -1,6 +1,6 @@
 * Documentation
     * [Coding Standard](Coding-Standard)
-    * [Installation instructions - v1.0](Installation instructions version 1.0)
+    * [Installation instructions - v1.0](Installation instructions)
     * [User manual - V1.0](User-Manual---Version-1.0)
 * For developers
     * [List of labels](List-of-labels)
