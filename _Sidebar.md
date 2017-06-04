@@ -4,7 +4,7 @@
         * [Installation instructions - v1.0](Installation-instructions-version-1.0)
         * [User manual - V1.0](User-Manual---Version-1.0)
     * Version 2.0
-        * [Installation instructions - v2.0](Installation-instructions-v2.0)
+        * [Installation instructions - v2.0](Installation-instructions---v2.0)
 * For developers
     * [List of labels](List-of-labels)
     * [Important dates](Important-dates)
