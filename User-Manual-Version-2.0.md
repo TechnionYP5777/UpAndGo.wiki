@@ -37,3 +37,29 @@ Pressing to 'build schedule' will present in the main window of the program one 
 ![](https://raw.githubusercontent.com/TechnionYP5777/UpAndGo/dep_branch/images/userManual%20v2/buildSched.png)<br>
 * It is possible to navigate between the schedules by pressing the navigation buttons 'next'/'prev' or clear the displayed schedule.<br>
 ![](https://raw.githubusercontent.com/TechnionYP5777/UpAndGo/dep_branch/images/userManual%20v2/schednav.png)<br>
+### Adding constraints
+At this version, there are 4 constraints from which the user is free to choose from in order the customize the schedule to fit his/her needs.<br>
+By Clicking the 'Define constraints' button a new window will appear showing the various options.<br>
+![](https://raw.githubusercontent.com/TechnionYP5777/UpAndGo/dep_branch/images/userManual%20v2/defineconstraints.png)<br>
+![](https://raw.githubusercontent.com/TechnionYP5777/UpAndGo/dep_branch/images/userManual%20v2/constraintswindow.PNG)<br>
+#### Free days
+By ticking the box the program will try to maximize the number of free days in the schedule.<br>
+![](https://raw.githubusercontent.com/TechnionYP5777/UpAndGo/dep_branch/images/userManual%20v2/freeDays.PNG)<br>
+#### Dead time
+By ticking the box the program will try to minimize the ammount of dead time between courses during the day.<br>
+![](https://raw.githubusercontent.com/TechnionYP5777/UpAndGo/dep_branch/images/userManual%20v2/minwindows.PNG)<br>
+#### Start and finish times
+These features allow you to set the start and finish times of your classes. All you got to do is to tick the relevant box and set the desired time to start your day or the time to finish it.<br>
+![](https://raw.githubusercontent.com/TechnionYP5777/UpAndGo/dep_branch/images/userManual%20v2/startfinish.PNG)<br>
+
+**_IMPORTANT - THE PROGRAM DOESN'T GUARANTEE FULL COMPLIANCE WITH THE GIVEN CONSTRAINTS, IT WORKS BY BEST-EFFORT METHOD SO IF IT IS NOT POSSIBLE TO GENERATE SCHEDULE THAT IMPLEMENTS ALL OF THE LIMITATIONS, IT WILL DISPLAY THE NEXT POSSIBLE SCHEDULE THAT CONTAINS MAXIMUM AMOUNT OF CONSTRAINTS_**
+
+### Saving schedule
+After building the schedule, you can save it so you can come back to it every time you'll open the program.<br>
+To do so, all you need to do is to press the 'save schedule' button near the build button.<br>
+![](https://raw.githubusercontent.com/TechnionYP5777/UpAndGo/dep_branch/images/userManual%20v2/saveSched.png)<br>
+ 
+## Technical support
+If you encounter any problem during your work with the system, please contact us in the 'Issues' section on this repository.
+
+**_THANKS! WE HOPE THAT YOU WILL HAVE A GOOD TIME USING OUR PRODUCT_**
