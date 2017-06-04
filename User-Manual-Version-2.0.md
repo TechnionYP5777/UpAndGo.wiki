@@ -10,3 +10,8 @@ The program doesn't require any installation, simply click on the next link and 
 ### Picking a course
 First step is to select your courses from the list of courses.<br> Just double-click on the course you choose and it will be removed from the list and will be shown in the chosen courses' list above.<br>
 ![](https://raw.githubusercontent.com/TechnionYP5777/UpAndGo/dep_branch/images/userManual%20v2/courseSelection.png)<br>
+### Searching and Finding a Course
+There are several ways to find a course:
+1. You can filter the courses' list by faculty by pressing the bar under the list and pick the desired faculty. The list will now present only courses from this faculty.<br>
+![](https://raw.githubusercontent.com/TechnionYP5777/UpAndGo/dep_branch/images/userManual%20v2/facultyOpen.png)
+![](https://raw.githubusercontent.com/TechnionYP5777/UpAndGo/dep_branch/images/userManual%20v2/facultyMain.png)
