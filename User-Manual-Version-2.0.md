@@ -29,3 +29,11 @@ From this inventory the schedule will be constructed.<br>
 Selecting course from the courses' list will create a display of its exams dates in a convenient bar under the schedule table.<br>
 ![](https://raw.githubusercontent.com/TechnionYP5777/UpAndGo/dep_branch/images/userManual%20v2/examsgeneral.png)<br>
 A yellow square indicates the exams dates and each green square between the dates represents a day without exam (for example, in the image above you can see that there is an exam in 234247 on 7.7 and 4 days after it there is an exam in 234267).<br>
+In a case of 2 or more exams that takes place on the same day, the program will present a red square.<br>
+![](https://raw.githubusercontent.com/TechnionYP5777/UpAndGo/dep_branch/images/userManual%20v2/examCollision.PNG)<br>
+## Generate schedule
+After completing the chosen courses' list, the next step is to generate schedule.<br>
+Pressing to 'build schedule' will present in the main window of the program one of the schedule that the algorithm has succeeded to assemble.<br>
+![](https://raw.githubusercontent.com/TechnionYP5777/UpAndGo/dep_branch/images/userManual%20v2/buildSched.png)<br>
+* It is possible to navigate between the schedules by pressing the navigation buttons 'next'/'prev' or clear the displayed schedule.<br>
+![](https://raw.githubusercontent.com/TechnionYP5777/UpAndGo/dep_branch/images/userManual%20v2/schednav.png)<br>
