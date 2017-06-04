@@ -1,7 +1,7 @@
 * Documentation
     * [Coding Standard](Coding-Standard)
-    * [Installation instructions](Installation-instructions)
-    * [User manual](User-Manual---Version-1.0)
+    * [Installation instructions - version 1.0](Installation-instructions)
+    * [User manual - Version-1.0](User-Manual---Version-1.0)
 * For developers
     * [List of labels](List-of-labels)
     * [Important dates](Important-dates)
