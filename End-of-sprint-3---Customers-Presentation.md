@@ -27,4 +27,15 @@ participants:
 * Let the user to choose to ignore course's lectures/tutorials.
 * Let the user choose it own specific lectures/tutorials.
     #### Bugs
-    * Fuzzy search throws exception if there is no match. 
+    * Fuzzy search throws exception if there is no match.
+    * Exam bar shows only Moed A exam and buggy.  
+
+### Post- presentation insights and thoughts
+#### Exam Bar
+* Adding Moed B exams bar.
+* Display both Moed A and B simultaneously.
+* Adding collapse effect that hide/show exams only when necessary.
+#### User interface
+* Moving 'Save schedule' button to NavBar.
+* Shorten the unnecessary text in all the buttons. 
+* Moving schedule buttons to the left side of the screen.
