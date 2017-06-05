@@ -24,6 +24,7 @@
     * [week 4](Weekly-23.4.17)
     * [week 5](Weekly-1.5.17)
     * [week 6](Weekly-8.5.17)
+    * [End of sprint 3 presentation](End-of-sprint-3---Customers-Presentation)
 * Useful links
     * [[GwtBootstrap3 demo | http://gwtbootstrap3.github.io/gwtbootstrap3-demo/#home]]
     * [[Boris Van Sosins Code|   https://www.dropbox.com/s/ejuenkxzkg5xi6f/yossi_gil-g6a-b9f3514bdf75.zip?dl=0 ]]
