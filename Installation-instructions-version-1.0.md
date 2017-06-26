@@ -1,5 +1,9 @@
 This page is a how-to guide for making a Sterile Import into Eclipse and running the program.<br>
+# Plugins requirements
+1. For App Engine, install [Cloud Tools for Eclipse](https://cloud.google.com/eclipse/docs/quickstart).
+2. For GWT, install the [GWT Eclipse plugin.](http://gwt-plugins.github.io/documentation/)<br>
 
+or download them through Eclipse Marketplace.
 # Download Up&Go
 Clone the project’s repository to your computer:
 ```
