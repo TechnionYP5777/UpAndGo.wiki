@@ -15,12 +15,12 @@ The authentication system is via your google account. Up & Go will not use any o
 ## Semester selection
 ![](https://raw.githubusercontent.com/TechnionYP5777/UpAndGo/master/images/userManual%20v2/final%20version/semesterpick.png)<br>
 Next to the sign-in button you can pick the semester for which you want to build the schedule.<br>
-**Note**- once you switch semester a small warning will pop that will alert you that any unsaved information will be lost.
+**Note**- once you switch semester a small warning will pop that will alert you that any unsaved information will be lost.<br>
 ![](https://github.com/TechnionYP5777/UpAndGo/blob/master/images/userManual%20v2/final%20version/semsterWarn.PNG)
 ## Course selection
 ### Picking a course
 First step is to select your courses from the list of courses.<br> You can choose a course by double-click on it -**Or**-
- by pressing the little green insert button next to the course name.<br>
+ by pressing the little green 'insert' button next to the course name.<br>
 ![](https://raw.githubusercontent.com/TechnionYP5777/UpAndGo/master/images/userManual%20v2/final%20version/coursePick.png)<br>
 The course will be removed from the list and will be shown in the chosen courses' list above.<br>
 ![](https://raw.githubusercontent.com/TechnionYP5777/UpAndGo/dep_branch/images/userManual%20v2/courseSelection.png)<br>
@@ -36,9 +36,11 @@ There are several ways to find a course:
 ![](https://raw.githubusercontent.com/TechnionYP5777/UpAndGo/dep_branch/images/userManual%20v2/searchnum.PNG)
 ### Chosen courses
 After selecting your courses they will be added to the chosen course list above the general list of courses.<br>
-Removing courses from the list is possible by double- clicking the course.<br> 
+Removing a single courses from the list is possible by double- clicking the course -**Or**- by pressing the little red 'remove' button next to the course name.<br>
+![](https://raw.githubusercontent.com/TechnionYP5777/UpAndGo/master/images/userManual%20v2/final%20version/removeCourse.png)<br>
+You can clear the list from all of the courses by clicking on the blue 'remove all' button under the list.<br> 
 From this inventory the schedule will be constructed.<br> 
-![](https://raw.githubusercontent.com/TechnionYP5777/UpAndGo/dep_branch/images/userManual%20v2/chosenCourses.png)
+![](https://raw.githubusercontent.com/TechnionYP5777/UpAndGo/master/images/userManual%20v2/final%20version/chosencourses.png)
 ## Exam schedule
 Selecting course from the courses' list will create a display of its exams dates in a convenient bar under the schedule table.<br>
 ![](https://raw.githubusercontent.com/TechnionYP5777/UpAndGo/dep_branch/images/userManual%20v2/examsgeneral.png)<br>
