@@ -50,31 +50,44 @@ The exam bar is horizontally scrollable, each green square between 2 exams repre
 ## Generate schedule
 After completing the chosen courses' list, the next step is to generate schedule.<br>
 Pressing to 'build schedule' will present in the main window of the program one of the schedule that the algorithm has succeeded to assemble.<br>
-![](https://raw.githubusercontent.com/TechnionYP5777/UpAndGo/dep_branch/images/userManual%20v2/buildSched.png)<br>
-* It is possible to navigate between the schedules by pressing the navigation buttons 'next'/'prev' or clear the displayed schedule.<br>
-![](https://raw.githubusercontent.com/TechnionYP5777/UpAndGo/dep_branch/images/userManual%20v2/schednav.png)<br>
+![](https://raw.githubusercontent.com/TechnionYP5777/UpAndGo/master/images/userManual%20v2/final%20version/buildSchedule.PNG)<br>
+* It is possible to navigate between the schedules by pressing the navigation buttons 'next'/'prev' or clear the displayed schedule. The program will present the number of the currently shown schedule out of all possible schedules that were calculated.<br>
+![](https://raw.githubusercontent.com/TechnionYP5777/UpAndGo/master/images/userManual%20v2/final%20version/schedNav.png)<br>
 ### Adding constraints
-At this version, there are 4 constraints from which the user is free to choose from in order the customize the schedule to fit his/her needs.<br>
+At this version, there are several constraints from which the user is free to choose from in order the customize the schedule to fit his/her needs.<br>
 By Clicking the 'Define constraints' button a new window will appear showing the various options.<br>
-![](https://raw.githubusercontent.com/TechnionYP5777/UpAndGo/dep_branch/images/userManual%20v2/defineconstraints.png)<br>
-![](https://raw.githubusercontent.com/TechnionYP5777/UpAndGo/dep_branch/images/userManual%20v2/constraintswindow.PNG)<br>
+![](https://raw.githubusercontent.com/TechnionYP5777/UpAndGo/master/images/userManual%20v2/final%20version/consbutton.png)<br>
+![](https://raw.githubusercontent.com/TechnionYP5777/UpAndGo/master/images/userManual%20v2/final%20version/conwindow.PNG)<br>
 #### Free days
-By ticking the box the program will try to maximize the number of free days in the schedule.<br>
-![](https://raw.githubusercontent.com/TechnionYP5777/UpAndGo/dep_branch/images/userManual%20v2/freeDays.PNG)<br>
+Tick the days in which you don't want the system will set you any lessons.<br>
+![](https://raw.githubusercontent.com/TechnionYP5777/UpAndGo/master/images/userManual%20v2/final%20version/freedays.PNG)<br>
 #### Dead time
 By ticking the box the program will try to minimize the ammount of dead time between courses during the day.<br>
-![](https://raw.githubusercontent.com/TechnionYP5777/UpAndGo/dep_branch/images/userManual%20v2/minwindows.PNG)<br>
+![](https://raw.githubusercontent.com/TechnionYP5777/UpAndGo/master/images/userManual%20v2/final%20version/minWindow.PNG)<br>
 #### Start and finish times
 These features allow you to set the start and finish times of your classes. All you got to do is to tick the relevant box and set the desired time to start your day or the time to finish it.<br>
-![](https://raw.githubusercontent.com/TechnionYP5777/UpAndGo/dep_branch/images/userManual%20v2/startfinish.PNG)<br>
-
+![](https://raw.githubusercontent.com/TechnionYP5777/UpAndGo/master/images/userManual%20v2/final%20version/constime.PNG)<br>
+#### Pick specific lesson
+You can pick a specific lecture or tutorial so you can go to your favorite lecturer or most convenient lesson.<br>
+In the constraints window, under 'manual lesson picking' you will find the list of your picked courses.<br>
+![](https://github.com/TechnionYP5777/UpAndGo/blob/master/images/userManual%20v2/final%20version/specificCourse1.PNG)<br>
+For each course you can tick 2 checkboxs, one for lectures and the other for tutorial, once youv'e ticked- you will be able to access a list of all available lectures/tutorial from which you can pick your desired lesson group.<br>
+You can also pick the option not to set any lectures or toturials.<br>
+![](https://raw.githubusercontent.com/TechnionYP5777/UpAndGo/master/images/userManual%20v2/final%20version/specific2.png)
+#### Create personal event
+Want to make sure to hit the gym every sunday or to make sure that the program will leave you time on wednesday to meet with your significant other?<br>
+You can create your own personal events that the program will consider when calculating the schedules. Just click on your desired start time of your event, give a title for the event and set its duration.<br>
+![](https://raw.githubusercontent.com/TechnionYP5777/UpAndGo/master/images/userManual%20v2/final%20version/hardcons.PNG)<br>
 **_IMPORTANT - THE PROGRAM DOESN'T GUARANTEE FULL COMPLIANCE WITH THE GIVEN CONSTRAINTS, IT WORKS BY BEST-EFFORT METHOD SO IF IT IS NOT POSSIBLE TO GENERATE SCHEDULE THAT IMPLEMENTS ALL OF THE LIMITATIONS, IT WILL DISPLAY THE NEXT POSSIBLE SCHEDULE THAT CONTAINS MAXIMUM AMOUNT OF CONSTRAINTS_**
 
 ### Saving schedule
-After building the schedule, you can save it so you can come back to it every time you'll open the program.<br>
-To do so, all you need to do is to press the 'save schedule' button near the build button.<br>
-![](https://raw.githubusercontent.com/TechnionYP5777/UpAndGo/dep_branch/images/userManual%20v2/saveSched.png)<br>
- 
+After building the schedule, you can save it so you can come back to it every time you'll open the program (user must be signed in).<br>
+To do so, all you need to do is to press the 'save schedule' button.<br>
+![](https://raw.githubusercontent.com/TechnionYP5777/UpAndGo/master/images/userManual%20v2/final%20version/save.PNG)<br>
+### Exporting schedule
+You can export your schedule to your Google Calendar so it will be available to you from every device and remind you not to be late for classes!<br>
+Click on 'export schedule', give Up&Go the necessary permitions to add the schedule to your acount and let us do all the work.<br>
+![](https://raw.githubusercontent.com/TechnionYP5777/UpAndGo/master/images/userManual%20v2/final%20version/export.PNG)
 ## Technical support
 If you encounter any problem during your work with the system, please contact us in the 'Issues' section on this repository.
 
