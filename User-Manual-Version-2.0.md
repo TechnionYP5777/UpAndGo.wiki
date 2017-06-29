@@ -29,7 +29,7 @@ There are several ways to find a course:
 1. You can filter the courses' list by faculty by pressing the bar under the list and pick the desired faculty. The list will now present only courses from this faculty.<br>
 ![](https://raw.githubusercontent.com/TechnionYP5777/UpAndGo/dep_branch/images/userManual%20v2/facultyOpen.png)
 ![](https://raw.githubusercontent.com/TechnionYP5777/UpAndGo/dep_branch/images/userManual%20v2/facultyMain.png)
-2. You can use the search bar above the list by typing either full or partial course number / course name.
+2. You can use the search bar above the list by typing either full or partial course number / course name.<br>
 ![](https://raw.githubusercontent.com/TechnionYP5777/UpAndGo/dep_branch/images/userManual%20v2/searchmain.png)<br>
 * The search term is not strict, you can type just part of the number/name.<br>
 ![](https://raw.githubusercontent.com/TechnionYP5777/UpAndGo/dep_branch/images/userManual%20v2/searchname.PNG)
@@ -42,11 +42,11 @@ You can clear the list from all of the courses by clicking on the blue 'remove a
 From this inventory the schedule will be constructed.<br> 
 ![](https://raw.githubusercontent.com/TechnionYP5777/UpAndGo/master/images/userManual%20v2/final%20version/chosencourses.png)
 ## Exam schedule
-Selecting course from the courses' list will create a display of its exams dates in a convenient bar under the schedule table.<br>
-![](https://raw.githubusercontent.com/TechnionYP5777/UpAndGo/dep_branch/images/userManual%20v2/examsgeneral.png)<br>
-A yellow square indicates the exams dates and each green square between the dates represents a day without exam (for example, in the image above you can see that there is an exam in 234247 on 7.7 and 4 days after it there is an exam in 234267).<br>
-In a case of 2 or more exams that takes place on the same day, the program will present a red square.<br>
-![](https://raw.githubusercontent.com/TechnionYP5777/UpAndGo/dep_branch/images/userManual%20v2/examCollision.PNG)<br>
+Selecting course from the courses' list will add it to a display of exams dates in a convenient bar. To access it you'll need to press the orange 'exams' button located on the lower left corner of the window. <br>
+![](https://raw.githubusercontent.com/TechnionYP5777/UpAndGo/master/images/userManual%20v2/final%20version/savebutton.png)<br>
+After clicking on the button you can switch between the "MOED ALEPH" or "MOED BET" display.<br>
+The exam bar is horizontally scrollable, each green square between 2 exams represents a free day.<br>
+![](https://raw.githubusercontent.com/TechnionYP5777/UpAndGo/master/images/userManual%20v2/final%20version/examScroll.PNG)<br>
 ## Generate schedule
 After completing the chosen courses' list, the next step is to generate schedule.<br>
 Pressing to 'build schedule' will present in the main window of the program one of the schedule that the algorithm has succeeded to assemble.<br>
