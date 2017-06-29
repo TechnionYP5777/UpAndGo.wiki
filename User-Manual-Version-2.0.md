@@ -3,12 +3,26 @@ Welcome!<br>
 This user manual will be your guide of how to use Up & Go scheduling program in order to create the best weekly and academic schedule suited for your needs.<br> 
 Being a student in the Technion is hard enough and current scheduling program available for students' use are too simple or over-complicated for most students and requires their valuable time.<br>
 Up & Go is a free, easy to use, automatic scheduler designed by a team of Technion's students in order make the weekly planning a bit more easier.<br>
-![](https://raw.githubusercontent.com/TechnionYP5777/UpAndGo/dep_branch/images/userManual%20v2/upandgomain.PNG)
+![](https://raw.githubusercontent.com/TechnionYP5777/UpAndGo/master/images/userManual%20v2/final%20version/emptysched.png)
 ## Installation 
-The program doesn't require any installation, simply click on the next link and you're already there - [Up&Go](https://upandgo-168508.appspot.com/) 
+The program doesn't require any installation, simply click on the next link and you're already there - [Up&Go](https://upandgo-168508.appspot.com/)
+## Sign In
+![](https://raw.githubusercontent.com/TechnionYP5777/UpAndGo/master/images/userManual%20v2/final%20version/signin.png)<br>
+In the upper right-hand of the window you will find a sign in button.<br>
+If you choose not to sign-in, you will be able to use our program as usual - pick courses and build a schedule, however you will not be able to save any information. Once you close the window all of your data will not be saved.<br>
+Signing in will grant you the option to save your schedule for further use every time you'll come back to the site.<br>
+The authentication system is via your google account. Up & Go will not use any of your personal data, it's used just for the sake of storing the schedule that you've build.
+## Semester selection
+![](https://raw.githubusercontent.com/TechnionYP5777/UpAndGo/master/images/userManual%20v2/final%20version/semesterpick.png)<br>
+Next to the sign-in button you can pick the semester for which you want to build the schedule.<br>
+**Note**- once you switch semester a small warning will pop that will alert you that any unsaved information will be lost.
+![](https://github.com/TechnionYP5777/UpAndGo/blob/master/images/userManual%20v2/final%20version/semsterWarn.PNG)
 ## Course selection
 ### Picking a course
-First step is to select your courses from the list of courses.<br> Just double-click on the course you choose and it will be removed from the list and will be shown in the chosen courses' list above.<br>
+First step is to select your courses from the list of courses.<br> You can choose a course by double-click on it -**Or**-
+ by pressing the little green insert button next to the course name.<br>
+![](https://raw.githubusercontent.com/TechnionYP5777/UpAndGo/master/images/userManual%20v2/final%20version/coursePick.png)<br>
+The course will be removed from the list and will be shown in the chosen courses' list above.<br>
 ![](https://raw.githubusercontent.com/TechnionYP5777/UpAndGo/dep_branch/images/userManual%20v2/courseSelection.png)<br>
 ### Searching and Finding a Course
 There are several ways to find a course:
