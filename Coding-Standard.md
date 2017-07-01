@@ -3,6 +3,7 @@ This page will detail the coding standards of Up&Go project. Each member should 
 # Develop Languages, Environments & IDE
 The Project created and developed by students (with guidance) as their final project.Such that, it comes with some strict restrictions:
 * Use Java Language as your code base. Specific use the newest JDK from oracle site: JDK 8. <br>
+* Spartanize your code. <br>
 * Use the newest Eclipse for Java developers . It is important due to the code refactoring plugin you should install and use - Spartainzer.<br>
 
 # Documentation
