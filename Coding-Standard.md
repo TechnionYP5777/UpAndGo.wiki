@@ -5,6 +5,8 @@ The Project created and developed by students (with guidance) as their final pro
 * Use Java Language as your code base. Specific use the newest JDK from oracle site: JDK 8. <br>
 * Spartanize your code. <br>
 * Use the newest Eclipse for Java developers . It is important due to the code refactoring plugin you should install and use - Spartainzer.<br>
+* Try to avoid from committing code with warning as much as you can (though, we allow warnings).<br>
+* Don't commit commented-out code. <br>
 
 # Documentation
 Each class should include a documentation that contains the name of the Author and a small description of the class.<br>  
