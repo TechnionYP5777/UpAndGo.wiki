@@ -1,6 +1,6 @@
 The UI is intuutive (mostly) and well formed. However i've found some bugs:
 
- set a frree day doesnt clear an event , and not enough info in collison #353 
+ not enough info in collison #353 
 
  Bug in a collision between a course and an user event #339 
 
