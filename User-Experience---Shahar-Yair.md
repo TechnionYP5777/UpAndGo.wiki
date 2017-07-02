@@ -10,3 +10,4 @@ So far, I opened these issues:
  Both of these were fixed by un-spartanizing the code.
 
 * #340 : Event collision problem.
+* #346 : Not clear how to use the google clendar.
