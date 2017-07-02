@@ -51,6 +51,10 @@ The exam bar is horizontally scrollable, each green square between 2 exams repre
 After completing the chosen courses' list, the next step is to generate schedule.<br>
 Pressing to 'build schedule' will present in the main window of the program one of the schedule that the algorithm has succeeded to assemble.<br>
 ![](https://raw.githubusercontent.com/TechnionYP5777/UpAndGo/master/images/userManual%20v2/final%20version/buildSchedule.PNG)<br>
+### Collision between Courses
+In case of collision between Courses, a window will pop up and will display a list of the colliding courses.<br>
+The user should click the course that he want to remove from the schedule, so the build will succeed.<br>
+![](https://raw.githubusercontent.com/TechnionYP5777/UpAndGo/master/images/userManual%20v2/final%20version/collisionExample.PNG)<br>
 * It is possible to navigate between the schedules by pressing the navigation buttons 'next'/'prev' or clear the displayed schedule. The program will present the number of the currently shown schedule out of all possible schedules that were calculated.<br>
 ![](https://raw.githubusercontent.com/TechnionYP5777/UpAndGo/master/images/userManual%20v2/final%20version/schedNav.png)<br>
 ### Adding constraints
