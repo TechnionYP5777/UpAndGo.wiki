@@ -96,7 +96,7 @@ Click on 'export schedule', give Up&Go the necessary permitions to add the sched
 If you encounter any problem during your work with the system, please contact us in the 'Issues' section on this repository.
 
 **_THANKS! WE HOPE THAT YOU WILL HAVE A GOOD TIME USING OUR PRODUCT_**<br>
-### Knowm Bugs
+### Known Bugs
 * Tooltip can be stuck on screen(rarely) to fix this just click anywhere on the page.
 * Courses that are on friday or start before 8:30 or finish after 20:30 will not be displayed.
 * When exporting to Google Calendar, refresh the google calendar to see the courses schedule.
