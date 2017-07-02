@@ -1,5 +1,7 @@
 The app is very convenient and flowing.
+
 No user installation required, so that's a big plus for the application. (karma++).
+
 So far, I opened these issues:
 
 * #335 : Time choosing didn't work on certain cases.
