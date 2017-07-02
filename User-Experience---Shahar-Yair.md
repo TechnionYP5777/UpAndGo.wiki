@@ -11,3 +11,4 @@ So far, I opened these issues:
 
 * #340 : Event collision problem.
 * #346 : Not clear how to use the google clendar.
+* #349 : Weired courses collision.
