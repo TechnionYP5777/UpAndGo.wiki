@@ -4,6 +4,6 @@ So far, I opened these issues:
 
 * #335 : Time choosing didn't work on certain cases.
 * #337 : Some of the timeframes weren't clickable.
-- Both of these were fixed by un-spartanizing the code.
+ Both of these were fixed by un-spartanizing the code.
 
 * #340 : Event collision problem.
