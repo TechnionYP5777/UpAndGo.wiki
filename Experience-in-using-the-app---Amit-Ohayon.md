@@ -30,3 +30,6 @@ First off, trying to use as anonymous user.
 Now trying as a logged on user:
 * Reported a bug about wrong hints showing up - [here](https://github.com/TechnionYP5777/UpAndGo/issues/356)
 * Reported an issue with schedules - [here](https://github.com/TechnionYP5777/UpAndGo/issues/357)
+* Saving a schedule works as expected.
+
+Overall, I think this is a very good project :+1: 
