@@ -26,3 +26,4 @@ First off, trying to use as anonymous user.
 * As an anonymous user, the "save schedule" appears as usual but when clicked an error appears (which is understandable since you save schedules on a user basis). I think a better approach would be either eliminating the button completely when not logged in, or even better making it greyed out and unclickable with a hint on mouse hover which says the user must be logged in to save a schedule.
 * Same for exporting schedules.
 * Another enhancement for exporting schedules - exporting to a file which can be downloaded and then uploaded to the site again on a later time, for users who don't want to use their Google account.
+* Reported a bug about wrong hints showing up - [here](https://github.com/TechnionYP5777/UpAndGo/issues/356)
