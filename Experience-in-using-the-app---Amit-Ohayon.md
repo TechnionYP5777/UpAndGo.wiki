@@ -27,3 +27,4 @@ First off, trying to use as anonymous user.
 * Same for exporting schedules.
 * Another enhancement for exporting schedules - exporting to a file which can be downloaded and then uploaded to the site again on a later time, for users who don't want to use their Google account.
 * Reported a bug about wrong hints showing up - [here](https://github.com/TechnionYP5777/UpAndGo/issues/356)
+* Reported an issue with schedules - [here](https://github.com/TechnionYP5777/UpAndGo/issues/357)
