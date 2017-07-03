@@ -15,4 +15,4 @@ So far, I opened these issues:
 
  All three were handled and closed.
 
-All in all, I am pleased to say that the application they created has the potential of being as convenient as choicefreak, if all the courses are added and some small GUI improvements ara made.
+All in all, I am pleased to say that the application they created has the potential of being as convenient as choicefreak, if all the courses are added and some small GUI improvements are made.
