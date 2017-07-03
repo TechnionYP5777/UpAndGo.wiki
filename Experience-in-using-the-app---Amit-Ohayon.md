@@ -20,4 +20,5 @@ First off, trying to use as anonymous user.
 * Reported a bug with test dates of courses that remained between semesters, probably relates to the previous bug.
 * Generating schedules is intuitive, easy and looking good :)
 * When pressing “Build Schedule” the is no indication that the schedule is being calculated and when it is done.
-* A minor visual bug - most buttons stay in “pressed” state after pressing them (appear a bit darker and with a black frame around it), which make you think the website is stuck.
+* A minor visual bug - most buttons stay in “pressed” state after pressing them (appear a bit darker and with a black frame around it), which make you think the website is stuck. I don't think there's need to open an issue about it considering it is very minor.
+* As mentioned [here](https://github.com/TechnionYP5777/UpAndGo/issues/351), the user is not aware that the constraints algorithm works as "best effort" and it would be expected that a relevant warning would pop up when there are no matching schedules. On a second thought, because you probably want to keep showing the results even if some constraints are not satisfied, maybe you could list the unfulfilled requests of each schedule in a drop down or something.
