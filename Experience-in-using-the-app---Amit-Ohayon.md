@@ -1,0 +1,23 @@
+## Overview
+In this page I will write my input on the usage of the application as a new user.
+
+## Installation Experiences
+~~1. Installing GClouds - Done~~
+
+~~2. Installing Cloud Tools for Eclipse - Done (These two first steps took 30 minutes)~~
+
+~~3. Installing GWT Eclipse Plugin - Done (End of first hour)~~
+ 
+Apparently I was trying to install version 1 instead of version 2 - the order in which it appears in the wiki should probably be version 2 above version 1, to prevent this kind of confusion…
+The good news - the new version doesn’t require installation! So no harm done :+1: 
+
+## Experimenting with the application
+First off, trying to use as anonymous user.
+* The UI is very fluent, good job!
+* When changing semester before making any changes, the warning message pops up. This is probably intended, but a nice enhancement would be checking if there are unsaved changes and only then issuing the warning if it is needed.
+* Searching courses - it seems like there is some kind of string comparison algorithm because it also suggests courses that are not exact match (e.g. searching for 234113 returns 134113, 234112 etc.).
+* There’s a bug where changing semester doesn’t clear selected courses box - opened an issue on github.
+* Reported a bug with test dates of courses that remained between semesters, probably relates to the previous bug.
+* Generating schedules is intuitive, easy and looking good :)
+* When pressing “Build Schedule” the is no indication that the schedule is being calculated and when it is done.
+* A minor visual bug - most buttons stay in “pressed” state after pressing them (appear a bit darker and with a black frame around it), which make you think the website is stuck.
