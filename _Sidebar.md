@@ -14,7 +14,7 @@
     * [GWT - First steps](GWT---first-steps)
     * [GWT - UiBinder](GWT---UiBinder)
     * [GWT - Maven](GWT---Maven-project)
-    * [GWT - Deploy](GWT--How-to-deploy-on-appengine)
+    * [AppEngine - Deploy](How-to-deploy-on-AppEngine)
     * [MVP Desing Pattern](MVP-Desing-Pattern)
     * [GWT & MVP](GWT-&-MVP)
 * Stand-up Meetings
